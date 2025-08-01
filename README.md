@@ -1,6 +1,3 @@
-# Credit-Score-Risk-Analysis
-A data analysis project using Python to predict credit risk.
-
 # Credit Score Risk Analysis Using Python
 
 ## 📌 Project Overview
