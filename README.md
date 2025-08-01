@@ -44,5 +44,3 @@ This project was completed by a team of five B.Tech students as part of a Data A
 - High in-hand salary and fewer debts relate to better credit scores.
 - Occupation and age also impact credit risk levels.
 - Visual patterns clearly differentiate low-risk and high-risk customer groups.
-
----
